@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica de JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        h1, h2 {
+            color: #0275d8;
+        }
+        .note {
+            background-color: #f9f9f9;
+            border-left: 3px solid #ccc;
+            padding: 10px;
+            margin: 20px 0;
+            font-style: italic;
+        }
+        button {
+            background-color: #0275d8;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover {
+            background-color: #025aa5;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 20px 0;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Práctica de JavaScript</h1>
+
+    <div class="note">
+        <strong>Nota:</strong> JavaScript es un lenguaje de programación que permite agregar interactividad a las páginas web. Es uno de los tres pilares del desarrollo web, junto con HTML y CSS.
+    </div>
+
+    <h2>1. Cambiar Contenido con innerHTML</h2>
+    <p id="demo">Este texto será cambiado por JavaScript.</p>
+    <button onclick="document.getElementById('demo').innerHTML = '¡Hola, JavaScript!'">Cambiar Texto</button>
+
+    <h2>2. Cambiar Valores de Atributos</h2>
+    <button onclick="document.getElementById('myImage').src='https://www.w3schools.com/js/pic_bulbon.gif'">Encender Luz</button>
+    <img id="myImage" src="https://www.w3schools.com/js/pic_bulboff.gif" alt="Bombilla">
+    <button onclick="document.getElementById('myImage').src='https://www.w3schools.com/js/pic_bulboff.gif'">Apagar Luz</button>
+
+    <h2>3. Ocultar Elementos HTML</h2>
+    <p id="ocultar">Este texto puede ser ocultado.</p>
+    <button onclick="document.getElementById('ocultar').style.display = 'none'">Ocultar Texto</button>
+    <button onclick="document.getElementById('ocultar').style.display = 'block'">Mostrar Texto</button>
+
+    <h2>4. Eventos en JavaScript</h2>
+    <p>Haz clic en el botón para ver la fecha y hora actual:</p>
+    <button onclick="document.getElementById('fecha').innerHTML = Date()">¿Qué hora es?</button>
+    <p id="fecha"></p>
+
+    <h2>5. Evento onchange</h2>
+    <p>Selecciona una fruta:</p>
+    <select id="mySelect" onchange="myFunction()">
+        <option value="Manzana">Manzana</option>
+        <option value="Naranja">Naranja</option>
+        <option value="Plátano">Plátano</option>
+        <option value="Fresa">Fresa</option>
+    </select>
+    <p id="frutaSeleccionada"></p>
+
+    <h2>6. JavaScript en Archivo Externo</h2>
+    <p>Este ejemplo simula el uso de un archivo JavaScript externo.</p>
+    <button onclick="externalFunction()">Haz clic para ver un mensaje</button>
+    <p id="mensajeExterno"></p>
+
+    <script>
+        // Función para el evento onchange
+        function myFunction() {
+            const seleccion = document.getElementById("mySelect").value;
+            document.getElementById("frutaSeleccionada").innerHTML = "Has seleccionado: " + seleccion;
+        }
+
+        // Función simulada para JavaScript en archivo externo
+        function externalFunction() {
+            document.getElementById("mensajeExterno").innerHTML = "¡Este mensaje viene de un archivo JavaScript externo!";
+        }
+    </script>
+</body>
+</html>

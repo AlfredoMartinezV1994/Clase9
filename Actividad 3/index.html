@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estilo Inline vs Externo en CSS</title>
+    <!-- Estilo externo (recomendado) -->
+    <link rel="stylesheet" href="estilos.css">
+    <!-- Estilo interno (menos común) -->
+    <style>
+    body 
+    {
+        font-family: 'Segoe UI', Tahoma
+    },
+        .interno {
+            color: #2e7d32;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Diferencias entre Estilo Inline y Externo</h1>
+    </header>
+    
+    <main>
+        <section>
+            <!-- Estilo inline (directo en el elemento) -->
+            <h2 style="color: #d32f2f; background-color: #ffcdd2;">1. Estilo Inline</h2>
+            <p style="font-style: italic; border: 1px dashed #d32f2f;">
+                Se aplica directamente en el elemento HTML usando el atributo "style".<br>
+                <strong>Ventaja:</strong> Rápido para cambios puntuales.<br>
+                <strong>Desventaja:</strong> Difícil de mantener, no es reutilizable.
+            </p>
+        </section>
+        
+        <section>
+            <h2 class="externo">2. Estilo Externo</h2>
+            <p class="externo">
+                Se define en un archivo .css separado y se enlaza con &lt;link&gt;.<br>
+                <strong>Ventaja:</strong> Fácil mantenimiento, reutilizable, separa contenido de diseño.<br>
+                <strong>Desventaja:</strong> Requiere archivo adicional.
+            </p>
+        </section>
+        
+        <section>
+            <h2 class="interno">3. Estilo Interno</h2>
+            <p class="interno">
+                Se define en la sección &lt;head&gt; dentro de &lt;style&gt;.<br>
+                <strong>Ventaja:</strong> Útil para estilos específicos de una página.<br>
+                <strong>Desventaja:</strong> No es reutilizable en otras páginas.
+            </p>
+        </section>
+        
+        <div class="consejo">
+            <p>💡 <strong>Consejo:</strong> Usa principalmente estilos externos para proyectos profesionales.</p>
+        </div>
+    </main>
+
+</body>
+</html>

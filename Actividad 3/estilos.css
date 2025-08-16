@@ -1,0 +1,14 @@
+/* Estilos externos - Archivo estilos.css */
+.externo {
+    color: #1565c0;
+    background-color: #e3f2fd;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.consejo {
+    background-color: #fff9c4;
+    padding: 15px;
+    border-left: 4px solid #ffd600;
+    margin-top: 20px;
+}

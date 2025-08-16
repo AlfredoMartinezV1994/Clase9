@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica de JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        h1,
+        h2 {
+            color: #0275d8;
+        }
+
+        .note {
+            background-color: #f9f9f9;
+            border-left: 3px solid #ccc;
+            padding: 10px;
+            margin: 20px 0;
+            font-style: italic;
+        }
+
+        button {
+            background-color: #0275d8;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        button:hover {
+            background-color: #025aa5;
+        }
+
+        pre {
+            background-color: #eee;
+            padding: 10px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Práctica de JavaScript</h1>
+
+    <div class="note">
+        <strong>Nota:</strong> Este código permite practicar conceptos clave de JavaScript, como el objeto `Math`,
+        condicionales, bucles, métodos de texto y arreglos.
+    </div>
+
+    <h2>1. El Objeto Math</h2>
+    <p>Constantes matemáticas:</p>
+    <pre>
+Math.E: <span id="mathE"></span>
+Math.PI: <span id="mathPI"></span>
+Math.SQRT2: <span id="mathSQRT2"></span>
+Math.SQRT1_2: <span id="mathSQRT1_2"></span>
+Math.LN2: <span id="mathLN2"></span>
+Math.LN10: <span id="mathLN10"></span>
+    </pre>
+
+    <h2>2. Redondear Números</h2>
+    <p>Ejemplos de redondeo:</p>
+    <pre>
+Math.round(4.6): <span id="round"></span>
+Math.ceil(4.2): <span id="ceil"></span>
+Math.floor(4.9): <span id="floor"></span>
+Math.trunc(4.9): <span id="trunc"></span>
+    </pre>
+
+    <h2>3. Math.sign()</h2>
+    <p>Retorna el signo de un número:</p>
+    <pre>
+Math.sign(5): <span id="signPos"></span>
+Math.sign(-5): <span id="signNeg"></span>
+Math.sign(0): <span id="signZero"></span>
+    </pre>
+
+    <h2>4. Math.random()</h2>
+    <p>Número aleatorio entre 0 y 1:</p>
+    <pre>
+Math.random(): <span id="random"></span>
+    </pre>
+
+    <h2>5. Condicionales: if, else, else if</h2>
+    <p>Ejemplo de condicional:</p>
+    <pre>
+let edad = 18;
+if (edad >= 18) {
+    resultado = "Eres mayor de edad.";
+} else {
+    resultado = "Eres menor de edad.";
+}
+Resultado: <span id="condicional"></span>
+    </pre>
+
+    <h2>6. Bucles: for</h2>
+    <p>Ejemplo de bucle for:</p>
+    <pre id="bucleFor"></pre>
+
+    <h2>7. Bucles: while</h2>
+    <p>Ejemplo de bucle while:</p>
+    <pre id="bucleWhile"></pre>
+
+    <h2>8. Propiedad Length</h2>
+    <p>Longitud de un texto:</p>
+    <pre>
+let text = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+text.length: <span id="length"></span>
+    </pre>
+
+    <h2>9. Método Slice</h2>
+    <p>Extraer parte de un texto:</p>
+    <pre>
+let str = "Apple, Banana, Kiwi";
+str.slice(7, 13): <span id="slice"></span>
+    </pre>
+
+    <h2>10. Convertir a Mayúsculas/Minúsculas</h2>
+    <p>Ejemplo de conversión:</p>
+    <pre>
+let text1 = "Hello World!";
+text1.toUpperCase(): <span id="upperCase"></span>
+text1.toLowerCase(): <span id="lowerCase"></span>
+    </pre>
+
+    <h2>11. Método toFixed</h2>
+    <p>Redondear a decimales específicos:</p>
+    <pre>
+let x = 9.656;
+x.toFixed(0): <span id="fixed0"></span>
+x.toFixed(2): <span id="fixed2"></span>
+x.toFixed(4): <span id="fixed4"></span>
+x.toFixed(6): <span id="fixed6"></span>
+    </pre>
+
+    <h2>12. Arreglos en JavaScript</h2>
+    <p>Ejemplo de arreglo:</p>
+    <pre>
+const cars = ["Ford", "Volvo", "BMW"];
+cars[0]: <span id="car0"></span>
+cars[1]: <span id="car1"></span>
+cars[2]: <span id="car2"></span>
+    </pre>
+
+    <script>
+        // 1. El Objeto Math
+        document.getElementById("mathE").textContent = Math.E;
+        document.getElementById("mathPI").textContent = Math.PI;
+        document.getElementById("mathSQRT2").textContent = Math.SQRT2;
+        document.getElementById("mathSQRT1_2").textContent = Math.SQRT1_2;
+        document.getElementById("mathLN2").textContent = Math.LN2;
+        document.getElementById("mathLN10").textContent = Math.LN10;
+
+        // 2. Redondear Números
+        document.getElementById("round").textContent = Math.round(4.6);
+        document.getElementById("ceil").textContent = Math.ceil(4.2);
+        document.getElementById("floor").textContent = Math.floor(4.9);
+        document.getElementById("trunc").textContent = Math.trunc(4.9);
+
+        // 3. Math.sign()
+        document.getElementById("signPos").textContent = Math.sign(5);
+        document.getElementById("signNeg").textContent = Math.sign(-5);
+        document.getElementById("signZero").textContent = Math.sign(0);
+
+        // 4. Math.random()
+        document.getElementById("random").textContent = Math.random();
+
+        // 5. Condicionales
+        let edad = 18;
+        let resultado = (edad >= 18) ? "Eres mayor de edad." : "Eres menor de edad.";
+        document.getElementById("condicional").textContent = resultado;
+
+        // 6. Bucle for
+        let textoFor = "";
+        for (let i = 0; i < 5; i++) {
+            textoFor += "The number is " + i + "<br>";
+        }
+        document.getElementById("bucleFor").innerHTML = textoFor;
+
+        // 7. Bucle while
+        let textoWhile = "";
+        let i = 0;
+        while (i < 5) {
+            textoWhile += "The number is " + i + "<br>";
+            i++;
+        }
+        document.getElementById("bucleWhile").innerHTML = textoWhile;
+
+        // 8. Propiedad Length
+        let text = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+        document.getElementById("length").textContent = text.length;
+
+        // 9. Método Slice
+        let str = "Apple, Banana, Kiwi";
+        document.getElementById("slice").textContent = str.slice(7, 13);
+
+        // 10. Convertir a Mayúsculas/Minúsculas
+        let text1 = "Hello World!";
+        document.getElementById("upperCase").textContent = text1.toUpperCase();
+        document.getElementById("lowerCase").textContent = text1.toLowerCase();
+
+        // 11. Método toFixed
+        let x = 9.656;
+        document.getElementById("fixed0").textContent = x.toFixed(0);
+        document.getElementById("fixed2").textContent = x.toFixed(2);
+        document.getElementById("fixed4").textContent = x.toFixed(4);
+        document.getElementById("fixed6").textContent = x.toFixed(6);
+
+        // 12. Arreglos
+        const cars = ["Ford", "Volvo", "BMW"];
+        document.getElementById("car0").textContent = cars[0];
+        document.getElementById("car1").textContent = cars[1];
+        document.getElementById("car2").textContent = cars[2];
+    </script>
+</body>
+
+</html>
